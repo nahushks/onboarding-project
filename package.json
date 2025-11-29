@@ -1,0 +1,13 @@
+{
+  "name": "onboarding_project",
+  "version": "1.0.0",
+  "description": "Employee Onboarding Project Files: - onboarding.sql      : SQL script to create database, tables, seed data, views, procedures, triggers. - app.js              : Minimal Node.js + Express REST API using mysql2. - .env.example        : Example environment variables file.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
